@@ -9,9 +9,9 @@
 ### 🎲 [hex-aram-ledger](https://github.com/ekko030120/hex-aram-ledger) — 海克斯大乱斗牧场账本 & 伤害局桌面助手
 > 专为《英雄联盟》极地 / 海克斯大乱斗开黑打造的极简桌面端与公网多桌实时结算台。
 
-- **桌面端极简三标签（对局 / 结算 / 总榜）**：~7.6 MB 纯 Go 单文件免安装，大厅自动同步、2+2+1 单人双倍随机抽签、严格 `>2/3` 系数投票、赛后瞬间自动抓伤害与同刻度双层对比条、原生置顶 HUD，严格只读官方本地接口（零内存读取、零游戏修改）。
+- **桌面端极简三标签（对局 / 结算 / 总榜）**：`7.76 MB` 纯 Go 单文件免安装，大厅自动同步、2+2+1 单人双倍随机抽签、严格 `>2/3` 系数投票、赛后瞬间自动抓伤害与同刻度双层对比条、原生置顶 HUD，支持 **WeGame 免管理员自动抓伤害**，严格只读官方本地接口（零内存读取、零游戏修改）。
 - **牧场账本与公网多桌云端同步**：完整支持 **鸡 / 羊 / 牛 / 馒头** 牧场口径、**5 位数伤害算牛牛（含 21111 神龙炸弹）**、跨局把挂大比分、五杀赏金与三禁海克斯检出、中途下桌结清与 **Bitmask DP 全局最少次转账**。
-- **在线体验与直连下载**：[https://hd.thewzy.com](https://hd.thewzy.com) · [Windows 桌面端直连下载](https://hd.thewzy.com/downloads/HexAramAssistant.exe)
+- **在线体验与直连下载**：[https://hd.thewzy.com](https://hd.thewzy.com) · [Windows 桌面端直连下载](https://hd.thewzy.com/downloads/HexAramAssistant.exe) · [v2.0.0 Release](https://github.com/ekko030120/hex-aram-ledger/releases/tag/v2.0.0)
 
 ---
 
